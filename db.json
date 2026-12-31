@@ -1,0 +1,74 @@
+{
+  "doctors": [
+    {
+      "id": "1",
+      "name": "Dr. Asma Rauf",
+      "speciality": "Child specialist",
+      "from": "17:00",
+      "to": "20:00",
+      "fee": 1500,
+      "limit": 30
+    },
+    {
+      "id": "2",
+      "name": "Dr. Kamran Ali",
+      "speciality": "General physician",
+      "from": "18:00",
+      "to": "22:00",
+      "fee": 800,
+      "limit": 40
+    },
+    {
+      "id": "3",
+      "name": "Dr. Hina Tariq",
+      "speciality": "Skin",
+      "from": "16:00",
+      "to": "19:00",
+      "fee": 2000,
+      "limit": 20
+    }
+  ],
+  "tokens": [
+    {
+      "id": "1",
+      "doctorId": "1",
+      "number": 14,
+      "date": "2026-12-31",
+      "patient": "Maryam",
+      "phone": "03001234567",
+      "fee": 1500,
+      "status": "serving",
+      "servingSince": "2026-12-31T12:15:00.000Z"
+    },
+    {
+      "id": "2",
+      "doctorId": "1",
+      "number": 15,
+      "date": "2026-12-31",
+      "patient": "Usman",
+      "phone": "03011234567",
+      "fee": 1500,
+      "status": "waiting"
+    },
+    {
+      "id": "3",
+      "doctorId": "2",
+      "number": 31,
+      "date": "2026-12-31",
+      "patient": "Naeem",
+      "phone": "03021234567",
+      "fee": 800,
+      "status": "seen"
+    },
+    {
+      "id": "4",
+      "doctorId": "3",
+      "number": 9,
+      "date": "2026-12-31",
+      "patient": "Zoya",
+      "phone": "03031234567",
+      "fee": 2000,
+      "status": "seen"
+    }
+  ]
+}

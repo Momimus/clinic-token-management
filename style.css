@@ -1,0 +1,224 @@
+:root {
+    --clinic-primary: #0d5c63;
+    --clinic-background: #f4f5f7;
+    --clinic-card: #ffffff;
+    --clinic-border: #dfe2e8;
+    --clinic-muted: #5b6170;
+    --bs-primary: #0d5c63;
+    --bs-primary-rgb: 13, 92, 99;
+    --bs-link-color: #0d5c63;
+    --bs-link-hover-color: #09484e;
+}
+
+body {
+    background-color: var(--clinic-background);
+    color: #212529;
+}
+
+.clinic-navbar {
+    background-color: var(--clinic-primary);
+}
+
+.clinic-navbar .navbar-brand {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.clinic-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.clinic-navbar .nav-link:hover,
+.clinic-navbar .nav-link.active {
+    color: #ffffff;
+}
+
+.theme-button {
+    color: var(--clinic-primary);
+    background-color: #ffffff;
+    border-color: #ffffff;
+    border-radius: 999px;
+}
+
+.page-title {
+    color: #16181d;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.card {
+    background-color: var(--clinic-card);
+    border: 1px solid var(--clinic-border);
+    border-radius: 0.6rem;
+}
+
+.doctor-card .card-body {
+    padding: 1rem;
+}
+
+.doctor-speciality,
+.text-muted {
+    color: var(--clinic-muted) !important;
+}
+
+.doctor-progress {
+    height: 0.4rem;
+    margin-bottom: 0.65rem;
+    background-color: #e9ebef;
+}
+
+.doctor-progress .progress-bar {
+    background-color: var(--clinic-primary);
+}
+
+.doctor-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.doctor-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    width: min(100%, 30rem);
+}
+
+.doctor-filters input,
+.doctor-filters select {
+    flex: 1 1 10rem;
+}
+
+.form-control,
+.form-select {
+    border-color: var(--clinic-border);
+}
+
+.statistic-number {
+    color: var(--clinic-primary);
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+.fee-total {
+    font-size: 1.35rem;
+}
+
+.table {
+    --bs-table-bg: var(--clinic-card);
+    --bs-table-striped-bg: #f8f9fa;
+}
+
+.table th,
+.table td {
+    vertical-align: middle;
+}
+
+.clinic-dialog {
+    width: min(100% - 2rem, 28rem);
+    padding: 0;
+    color: inherit;
+    background: var(--clinic-card);
+    border: 1px solid var(--clinic-border);
+    border-radius: 0.65rem;
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.2);
+}
+
+.clinic-dialog::backdrop {
+    background: rgba(16, 24, 32, 0.5);
+}
+
+.dialog-header,
+.dialog-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.9rem 1rem;
+    border-bottom: 1px solid var(--clinic-border);
+}
+
+.dialog-footer {
+    justify-content: flex-end;
+    gap: 0.5rem;
+    border-top: 1px solid var(--clinic-border);
+    border-bottom: 0;
+}
+
+.dialog-body {
+    padding: 1rem;
+}
+
+.dialog-close {
+    padding: 0 0.25rem;
+    color: var(--clinic-muted);
+    background: none;
+    border: 0;
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.dark-mode {
+    --clinic-background: #16191d;
+    --clinic-card: #22262c;
+    --clinic-border: #3a3f47;
+    --clinic-muted: #9aa1aa;
+    --bs-body-color: #e9ecef;
+    --bs-secondary-color: #9aa1aa;
+    --bs-border-color: #3a3f47;
+    color: #e9ecef;
+    color-scheme: dark;
+}
+
+.dark-mode .page-title {
+    color: #f1f3f5;
+}
+
+.dark-mode .list-group-item,
+.dark-mode .form-control,
+.dark-mode .form-select {
+    color: #e9ecef;
+    background-color: var(--clinic-card);
+    border-color: var(--clinic-border);
+}
+
+.dark-mode .form-control::placeholder {
+    color: #9aa1aa;
+}
+
+.dark-mode .table {
+    --bs-table-color: #e9ecef;
+    --bs-table-bg: var(--clinic-card);
+    --bs-table-striped-bg: #292e35;
+    --bs-table-striped-color: #e9ecef;
+    --bs-table-hover-bg: #30363e;
+    --bs-table-hover-color: #ffffff;
+    border-color: var(--clinic-border);
+}
+
+.dark-mode .table-light {
+    --bs-table-color: #e9ecef;
+    --bs-table-bg: #292e35;
+    --bs-table-border-color: var(--clinic-border);
+}
+
+.dark-mode .doctor-progress {
+    background-color: #363c44;
+}
+
+@media (max-width: 575px) {
+    .clinic-navbar .container {
+        row-gap: 0.4rem;
+    }
+
+    .clinic-navbar .navbar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .clinic-navbar .nav-link {
+        padding-right: 0.5rem;
+        padding-left: 0.5rem;
+    }
+}
